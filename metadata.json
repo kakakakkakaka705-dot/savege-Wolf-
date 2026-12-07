@@ -1,0 +1,6 @@
+{
+  "name": "SAVAGE WOLF",
+  "description": "Personal bodybuilding workout tracker featuring bilingual Arabic and English support, anatomical target muscle diagrams, 5 training methods, progressive overload tracking, PR detection, and offline localStorage persistence.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
